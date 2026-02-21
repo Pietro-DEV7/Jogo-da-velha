@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive; 
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f7f7f7;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+hr {
+    height: 3px;
+    background-color: black;
+    margin-bottom: 10px; 
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.game button {
+    width: 100px;
+    height: 100px;
+    font-size: 50px;
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
